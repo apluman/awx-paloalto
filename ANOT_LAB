@@ -1,0 +1,5 @@
+git add paloalto_test.yml
+git commit -m "Initial Palo Alto test playbook"
+git branch -M main
+git remote add origin https://github.com/<YOUR_GITHUB_USERNAME>/awx-paloalto.git
+git push -u origin main
